@@ -1,1 +1,1 @@
-![](https://photos.app.goo.gl/gmh7xznYECvKpobu9)
+![](https://github.com/TheMagicOfThings/wizard-lamp/blob/master/Images/20200409_135325.jpg)
