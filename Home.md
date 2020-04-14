@@ -190,7 +190,7 @@ For example setting the red value to full brightness(r = 255) and the green and 
 Click on Tools and from the drop down menu select:
 * Board: "Arduino Nano"
 * Processor: "ATmega328P(Old Bootloader)"
-* Port will be selected automatically but if doesn't work change it other available port.
+* Port will be selected automatically but if it doesn't work change it other available port.
 
 After selecting the board, processor and port click on the arrow in the top left corner to upload the code.
 
