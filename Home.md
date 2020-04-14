@@ -4,6 +4,10 @@
 Make a magic wand activated light!  Even Merlin had to start somewhere.
 
 With a tap of your magic wand you turn your wizard light on and off.  You are magic!
+
+* Buy the Wizard Lamp kit at [The Cauldron Shop](https://cauldronshop.com/collections/frontpage/products/diy-wizard-lamp)
+* Buy a Magic Wand at [The Cauldron Shop](https://cauldronshop.com/products/personalised-wand)
+
 ## Parts Included
 ![](https://github.com/TheMagicOfThings/wizard-lamp/blob/master/Images/20200409_135325.jpg)
 
@@ -154,7 +158,41 @@ Open Arduino IDE and click Sketch -> Include Library -> Manage Libraries...
 Type NeoPixel in the search bar, select the Adafruit NeoPixel from the results and click Install.
 ![](https://github.com/TheMagicOfThings/wizard-lamp/blob/master/Images/neopixel2.png)
 
-Download the code from [the top of this page](https://github.com/TheMagicOfThings/wizard-lamp) by clicking on Clone or download and the Download ZIP.
+
+### **Download the code from [the top of this page](https://github.com/TheMagicOfThings/wizard-lamp) by clicking on Clone or download and then Download ZIP.**
+![](https://github.com/TheMagicOfThings/wizard-lamp/blob/master/Images/download-code.png)
+
+Open the DIY_Wizard_Lamp.ino file.
+The WS2812 is a full colour LED with red, green and blue LEDs are integrated with a driver chip in a single package.
+
+The following line sets the pixel colour. You can enter a value from 0 to 255 for the red green and blue LEDs. Zero means the colour is off and 255 means the colour is full brightness.
+For example setting the red value to full brightness(r = 255) and the green and blue values to zero brightness(g = 0, b = 0;) will be show as a red colour `int r = 255, g = 0, b = 0;`. Setting red and green to full brightness and blue to zero   `int r = 255, g = 255, b = 0;` will be yellow colour. There are over 16 million possible combinations(colours).
+
+`//Set the pixel colour`
+
+`// strip.Color takes RGB values, from 0,0,0 up to 255,255,255 `
+
+`int r = 180, g = 255, b = 255;`
+
+
+
+### **Uploading the code to the board.**
+
+![](https://github.com/TheMagicOfThings/wizard-lamp/blob/master/Images/upload-code.png)
+
+Click on Tools and from the drop down menu select:
+* Board: "Arduino Nano"
+* Processor: "ATmega328P(Old Bootloader)"
+* Port will be selected automatically but if doesn't work change it other available port.
+
+After selecting the board, processor and port click on the arrow in the top left corner to upload the code.
+
+You might need the CH340 USB drivers in order to upload to the bard. You can download them from here:
+* [CH340 Windows](http://www.wch.cn/downloads/file/65.html)
+* [CH340 Linux](http://www.wch.cn/downloads/file/177.html)
+* [CH340 MAC](http://www.wch.cn/downloads/file/178.html)
+
+
 
 
 
