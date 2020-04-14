@@ -8,6 +8,13 @@ With a tap of your magic wand you turn your wizard light on and off.  You are ma
 * Buy the Wizard Lamp kit at [The Cauldron Shop](https://cauldronshop.com/collections/frontpage/products/diy-wizard-lamp)
 * Buy a Magic Wand at [The Cauldron Shop](https://cauldronshop.com/products/personalised-wand)
 
+## In this guide:
+* [Parts Included](https://github.com/TheMagicOfThings/wizard-lamp/wiki#parts-included)
+* [Tools](https://github.com/TheMagicOfThings/wizard-lamp/wiki#tools-not-included)
+* [Assembling the box](https://github.com/TheMagicOfThings/wizard-lamp/wiki#assembly)
+* [Wiring](https://github.com/TheMagicOfThings/wizard-lamp/wiki#wiring)
+* [Code](https://github.com/TheMagicOfThings/wizard-lamp/wiki#code)
+
 ## Parts Included
 ![](https://github.com/TheMagicOfThings/wizard-lamp/blob/master/Images/20200409_135325.jpg)
 
