@@ -166,7 +166,7 @@ Open the DIY_Wizard_Lamp.ino file.
 The WS2812 is a full colour LED with red, green and blue LEDs are integrated with a driver chip in a single package.
 
 The following line sets the pixel colour. You can enter a value from 0 to 255 for the red green and blue LEDs. Zero means the colour is off and 255 means the colour is full brightness.
-For example setting the red value to full brightness(r = 255) and the green and blue values to zero brightness(g = 0, b = 0;) will be show as a red colour `int r = 255, g = 0, b = 0;`. Setting red and green to full brightness and blue to zero   `int r = 255, g = 255, b = 0;` will be yellow colour. There are over 16 million possible combinations(colours).
+For example setting the red value to full brightness(r = 255) and the green and blue values to zero brightness(g = 0, b = 0;) will be shown as a red colour `int r = 255, g = 0, b = 0;`. Setting red and green to full brightness and blue to zero   `int r = 255, g = 255, b = 0;` will be yellow colour. There are over 16 million possible combinations(colours).
 
 `//Set the pixel colour`
 
